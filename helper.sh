@@ -38,7 +38,7 @@ function action_new_day {
     gh issue create -R marjamis/advent-of-code --parent "$parent" --title "Year $year - Day $day" --label "enhancement" --assignee @me --body "Complete the days challenge."
 
     # Set up the local git details
-    branchName = "year$year-day-$day"
+    branchName="year$year-day$day"
     git wtcb $branchName 
     cd $branchName
 
