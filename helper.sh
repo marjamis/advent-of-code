@@ -69,7 +69,7 @@ if [ ! $(command -v gum) ] ; then
 fi
 
 # Check if git alias wtcb is available and if not exit with details on how to install
-if [ ! $(command -v gum) ] ; then
+if [ ! $(git config alias.wtcb) ] ; then
     error "Git create branch alias (wtcb) is not available. Please ensure this is available to git" 2 "no"
 fi
 
